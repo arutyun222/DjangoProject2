@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Опрос</title>
+</head>
+<body>
+    <h1>Опрос</h1>
+    <form method="post">
+        {% csrf_token %}
+        
+        <p>{{ form.choice.label }}</p>
+        
+        {{ form.choice }}
+        
+        <br>
+        <button type="submit">Отправить</button>
+    </form>
+</body>
+</html>
